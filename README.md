@@ -259,17 +259,17 @@ This repository archives source code that was leaked from Anthropic's npm regist
 ## 📊 Kod İstatistikleri
 
 <!-- ceran-loc:start -->
-> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-11-27
 > Hariç: ceran-loc
 
 | Dosya | Kod | Yorum | Boş | Toplam |
 |---:|---:|---:|---:|---:|
-| 1.902 | **391.121** | 86.511 | 35.861 | 513.493 |
+| 1.902 | **391.133** | 86.513 | 35.865 | 513.511 |
 
 | Uzantı | Kod | Yorum | Boş | Dosya | Pay |
 |---|---:|---:|---:|---:|---:|
 | `.ts` | 273.971 | 73.331 | 32.695 | 1.332 | %70 |
 | `.tsx` | 116.936 | 13.180 | 3.103 | 552 | %29 |
-| `.md` | 194 | 0 | 63 | 1 | %0 |
+| `.md` | 206 | 2 | 67 | 1 | %0 |
 | `.js` | 20 | 0 | 0 | 17 | %0 |
 <!-- ceran-loc:end -->
